@@ -1,40 +1,39 @@
-let nome;
-let tipo = [];
-let obra = [];
 
-while (true) {
-        nome = prompt("Digite o nome do artista:");
-
-        
-        if (nome.trim() == "") {
-            alert("Nome inválido!");
-
-        } else {
-            break;
-        }
+let soma = 0;
 
 
-    }while (true) {
-        tipo = prompt("Digite o tipo da obra:");
+for (let i = 0;i < 5;i++) {
+   
+let nome = prompt("Digite o nome..");
+let preco = prompt("Digite seu preço...");
 
-        //trim remove os espaços da variável
-        if (tipo.trim() == "") {
-            alert("Nome inválido!");
-
-        } else {
-            break;
-        }
+    soma+=preco
+    
+}
+alert ("A soma dos produtos é R$" + soma);
+let preco;
 
 
-    }while (true) {
-        obra = prompt("Digite a obra:");
+    while (true){
+        preco = Number(prompt("Digite o preço do produto:"));
 
-        
-        if (obra.trim() == "") {
-            alert("Nome inválido!");
 
-        } else {
-            break;
-        }
-    } alert ("Nome:" + nome + "\nTipo:" + tipo + "\nObra:" + obra);
+
+
+    // isNan verifica se um caractere é um número
+        if (isNaN(preco)) {
+            alert("Isso não é um preço válido");
+     }else {
+        break; 
+     }
+    }
+
+
+    produtos[i] = {
+        produtoNome: nome,
+        produtoPreco: preco,
+   
+    }
+
+
 
