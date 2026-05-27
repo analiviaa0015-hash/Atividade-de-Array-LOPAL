@@ -1,39 +1,54 @@
-
+let produtos = [];
 let soma = 0;
-
+let preco = 0;
+let nome = "";
 
 for (let i = 0;i < 5;i++) {
-   
-let nome = prompt("Digite o nome..");
-let preco = prompt("Digite seu preço...");
-
-    soma+=preco
     
-}
-alert ("A soma dos produtos é R$" + soma);
-let preco;
 
+    while(true){
+         nome = prompt("Digite o nome..");
 
-    while (true){
-        preco = Number(prompt("Digite o preço do produto:"));
+         if(nome.trim() === ""){
+            alert("Nome não pode ser vazio!");
 
+         }else{
+            break;
+         }
+    }
+    
 
+    while(true){
+        preco = Number(prompt("Digite seu preço..."));
 
-
-    // isNan verifica se um caractere é um número
-        if (isNaN(preco)) {
+        if(isNaN(preco)){
             alert("Isso não é um preço válido");
-     }else {
-        break; 
-     }
+        }else{
+            break;
+        }
+
     }
 
+      produtos[i] = {
+        nome: nome,
+        preco: preco
+        
 
-    produtos[i] = {
-        produtoNome: nome,
-        produtoPreco: preco,
-   
     }
+
+}
+
+let mensagem = "=== PRODUTOS ===\n\n";
+
+for (let i = 0; i < produtos.length; i++) {
+    soma += produtos[i].preco;
+    mensagem += "Produto:" + produtos[i].nome + "\n";
+    mensagem += "Preço: R$" + produtos[i].preco + "\n";
+
+}
+mensagem += "Valor total: " + soma;
+alert(mensagem)
+    
 
 
 
