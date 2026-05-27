@@ -1,40 +1,45 @@
-let nome;
-let tipo = [];
-let obra = [];
+let personagem = {}
 
 while (true) {
-        nome = prompt("Digite o nome do artista:");
-
-        
-        if (nome.trim() == "") {
-            alert("Nome inválido!");
-
-        } else {
-            break;
-        }
+    personagem.nome = prompt("Digite o nome do personagem :");
 
 
-    }while (true) {
-        tipo = prompt("Digite o tipo da obra:");
+    if (personagem.nome.trim() == "") {
+        alert("Nome inválido!");
 
-        //trim remove os espaços da variável
-        if (tipo.trim() == "") {
-            alert("Nome inválido!");
-
-        } else {
-            break;
-        }
+    } else {
+        break;
+    }
 
 
-    }while (true) {
-        obra = prompt("Digite a obra:");
+} 
 
-        
-        if (obra.trim() == "") {
-            alert("Nome inválido!");
+while (true) {
+    personagem.tipo = prompt("Digite o tipo da obra:");
 
-        } else {
-            break;
-        }
-    } alert ("Nome:" + nome + "\nTipo:" + tipo + "\nObra:" + obra);
+    //trim remove os espaços da variável
+    if (personagem.tipo.trim() == "") {
+        alert("Nome inválido!");
+
+    } else {
+        break;
+    }
+
+
+} 
+
+while (true) {
+    personagem.obra = prompt("Digite a obra:");
+
+
+    if (personagem.obra.trim() == "") {
+        alert("Nome inválido!");
+
+    } else {
+        break;
+    }
+} 
+
+
+alert("Nome:" + personagem.nome + "\nTipo:" + personagem.tipo + "\nObra:" + personagem.obra);
 
